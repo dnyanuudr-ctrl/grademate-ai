@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GradeMate AI</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside id="side"><h1><i class="fa-solid fa-graduation-cap"></i> GradeMate AI</h1><nav id="nav"></nav></aside>
+<main><button id="menu" aria-label="Menu"><i class="fa-solid fa-bars"></i></button><div id="view"></div></main>
+<button id="fab" aria-label="Open assistant"><i class="fa-solid fa-comment-dots"></i></button>
+<section id="chat" hidden>
+  <header>GradeMate AI Assistant <small>Rule-based demo</small></header>
+  <div id="log" aria-live="polite"></div>
+  <div id="chips"></div>
+  <form id="ask"><input id="q" placeholder="Ask about your grades" autocomplete="off"><button>Send</button></form>
+</section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
